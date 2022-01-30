@@ -1,0 +1,74 @@
+
+Thursday, 20th of January 2022
+==============================
+
+Meeting minutes: inside the Google Drive.  Ask Nolan, Francis or Kelly to push it, aka make it available in the wikis.
+
+
+
+Tutorial SA, 21st of January 2022
+=================================
+
+Booked Time Slot :  12:45
+Attendance for Group K : Joe, Emily, Nolan, Agnes
+
+Nolan asked 1 question about the purpose of the tutorial
+Agnes shared her screen and checked with the TA what is missing.
+
+*** MORE RESEARCH NEEDED ***
+
+1) Roles missing next to our names 
+
+Ex: Researchers, programmers, program manager (Nolan's suggestion), secretary, leader, etc.
+
+2) Version of technology
+
+Ex: (fiction) "NodeJS works for version X, but NOT for version Y or Z"
+
+3) Add some "Wiki" (I asked if it means reference, TA said ...."yes")
+|
+----> Wiki, search it. (In fact, on the net, you can find everything about wiki, minutes, stories....etc.). 
+|
+----> Main part of this project is "search".  Searching will teach you everything.
+
+End of the meeting.
+
+
+
+Meeting immediately afterwards:
+===============================
+
+Agile, Scrum vs Kanban (?) to research.
+
+User stories and backlog (task list?) to research.
+
+Jira to setup and research (Nolan, Joe, Agnes).
+
+
+
+Sunday, 23rd of January 2022
+============================
+
+1) **What is React?**. It is a  "open-source JavaScript library that is used for building user interfaces specifically for single-page applications."  
+--> Invented by Facebook (now Meta).
+--> Why use it : 2 students in the team have experience with it. 
+--> Learning curve needed for other students : significant but  tutorials exist online.  
+
+2) **What is Gatsby?**  It is a full-stack front-end framework.  Experimented developers called it awesome, higher level, etc. 
+--> Anecdotal : I know 1 person who used it.  But the person is not very available to teach. 
+--> All the team members will have a PRESUMABLY steep learning curve to handle it. 
+
+
+My (Agnes) take on it : 
+React ("easier but not Xtremely easy") or Gatsby ("Powerful but demanding")? 
+Team decision to be made shortly.
+**Please let me know if edits are needed!**
+
+
+
+
+
+Thursday, 27th of January 2022
+==============================
+
+Meeting minutes: inside the Google Drive.  Ask Nolan, Francis or Kelly to push it, aka make it available in the wikis.
