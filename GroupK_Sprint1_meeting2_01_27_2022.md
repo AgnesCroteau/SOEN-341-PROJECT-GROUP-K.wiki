@@ -1,3 +1,15 @@
+January 27th
+============
+
+-Roles for everyone (Team lead, tech researcher, programmer: front-end/back-end, note-taker, web designer)
+
+-Technologies (front-end: React, back-end: API? Node js, Databases?, Hosting: firebase?)
+
+-Have users stories
+
+-Make up teams for pair programming (in case of someone being stuck, to hold each other accountable for deadlines and do code review). 
+
+
 [Supplementary information : Sunday, 23rd of January 2022 ]
 -----------------------------------------------------------
 
