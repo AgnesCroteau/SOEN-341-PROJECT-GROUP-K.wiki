@@ -1,11 +1,17 @@
 **Wiki**
 * [Home](https://github.com/AgnesCroteau/SOEN-341-PROJECT-GROUP-K/wiki)
 
-**Sprints**
-* [Sprint 1](https://github.com/AgnesCroteau/SOEN-341-PROJECT-GROUP-K/wiki/GroupK_Sprint1_meeting1_01_20_2022)
-* [Sprint 2](https://github.com/AgnesCroteau/SOEN-341-PROJECT-GROUP-K/wiki/GroupK_Sprint1_meeting2_....)
-* [Sprint 3]()
-* [Sprint 4]()
+**Sprint 1**
+* [Meeting 1](https://github.com/AgnesCroteau/SOEN-341-PROJECT-GROUP-K/wiki/GroupK_Sprint1_meeting1_01_20_2022)
+* [Meeting 2]()
+
+**Sprint 2**
+* [Meeting 1]()
+* [Meeting 2]()
+
+**Sprint 3**
+* [Meeting 1]()
+* [Meeting 2]()
 
 **Other**
 * [Acceptance Tests](https://github.com/AgnesCroteau/SOEN-341-PROJECT-GROUP-K/wiki/Acceptance-Tests)
