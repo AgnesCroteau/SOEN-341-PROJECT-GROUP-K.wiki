@@ -10,7 +10,7 @@ Tutorial SA, 21st of January 2022
 =================================
 
 Booked Time Slot :  12:45
-Attendance for Group K : Joe, Emily, Nolan, Agnes
+Attendance for Group K : Joe, Emilie, Nolan, Agnes
 
 Nolan asked 1 question about the purpose of the tutorial
 Agnes shared her screen and checked with the TA what is missing.
