@@ -14,8 +14,8 @@ Attended by Emilie, Agnes, Huy-Long, Joe, Nolan, Francis
 | Student Name  | Student ID | Experience | Availability |
 | ------------- | ------------- | ------------- | ------------- |
 | Nolan Bastien | 40179166 | SOEN 287, React Internship, good with github | “I should be pretty available this semester.” |
-| Agnès Croteau  | 26720927 | AgnesCroteau | Researcher & Programmer |
-| Joe El-Khoury  | 40173108 | Aboudik1452 | Programmer |
+| Agnès Croteau  | 26720927 | SOEN287, GitHub, Bash | 5 courses but will be serious |
+| Joe El-Khoury  | 40173108 | SOEN 287, Software Automation Internship (HTML, XML, Python), Familiar with Github | 5 courses, but will try to be available whenever I can, mostly on weekends and during evenings. |
 | Huy-Long Tran  | 40076313 | ThaCovenant | Programmer |
 | Francis Castagna Narcisse | 40097641 | cnfrancis | Backend Programmer & Web designer |
 | Kelly Acoca | 27531389 | KellyA | Programmer & Technical Writer |
