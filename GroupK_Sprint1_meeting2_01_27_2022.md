@@ -1,5 +1,7 @@
-January 27th
-============
+Thursday, 27th of January 2022
+==============================
+
+Meeting minutes: inside the Google Drive.  Ask Nolan, Francis or Kelly to push it, aka make it available in the wikis.
 
 -Roles for everyone (Team lead, tech researcher, programmer: front-end/back-end, note-taker, web designer)
 
