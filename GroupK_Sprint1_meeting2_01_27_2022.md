@@ -16,7 +16,12 @@ Thursday, 27th of January 2022
 |Nolan|SOEN 287, React Internship, good with github|Scrum Master|Agnès|
 |Francis|Familiar with github, know basic HTML, CSS, JS and React from playing with them. Very good with Python|Back end, web designer (visuals, color palette)|Kelly|
 |Joe|SOEN 287, Software Automation Internship (HTML, XML, Python), Familiar with Github| Both | Huy-Long |
-|Agnès| SOEN287, GitHub | Researcher - programmer | Nolan |
+|Agnès| SOEN287, GitHub, Bash| Researcher - programmer | Nolan |
+|Huy-Long Tran| None regarding web development. Beginner to Github. Knows a bit of python/micropython.| Front-end programmer | Joe|
+|Kelly| C++, Java, and basic python. Familiar with Github | Back-end. President of Writing Department (make sure meeting minutes and Wiki are ok)| Francis|
+
+
+
 
 
 [Supplementary information : Sunday, 23rd of January 2022 ]
