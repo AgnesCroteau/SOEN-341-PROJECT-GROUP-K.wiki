@@ -13,6 +13,9 @@ Thursday, 27th of January 2022
 |Name | Programming Expertise | Role | Teammate |
 |-----|-----------------------|------|----------|
 |Emilie|SOEN 287 Front End and Back End, Hosting on AWS. New to GitHub.|Front end|Nolan - Agnès|
+|Nolan|SOEN 287, React Internship, good with github|Scrum Master|Agnès|
+|Francis|Familiar with github, know basic HTML, CSS, JS and React from playing with them. Very good with Python|Back end, web designer (visuals, color palette)|Kelly|
+
 
 
 [Supplementary information : Sunday, 23rd of January 2022 ]
