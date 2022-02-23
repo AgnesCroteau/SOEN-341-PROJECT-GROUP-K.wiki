@@ -2,7 +2,15 @@
 Thursday, 20th of January 2022
 ==============================
 
-Meeting minutes: inside the Google Drive.  Ask Nolan, Francis or Kelly to push it, aka make it available in the wikis.
+Attended by Emilie, Agnes, Huy-Long, Joe, Nolan, Francis
+
+
+- Presentation (what's your experience with web programming, what's your experience with Github, how “serious” are you taking this project)
+
+- Determine who wants to be project manager, responsible for big picture project, progress.
+
+- Nolan’s idea: Form group pairs for helping each other and pair programming
+
 
 
 
