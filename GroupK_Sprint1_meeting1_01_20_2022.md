@@ -72,13 +72,3 @@ User stories and backlog (task list?) to research.
 
 Jira to setup and research (Nolan, Joe, Agnes).
 
-
-
-
-
-
-
-Thursday, 27th of January 2022
-==============================
-
-Meeting minutes: inside the Google Drive.  Ask Nolan, Francis or Kelly to push it, aka make it available in the wikis.
