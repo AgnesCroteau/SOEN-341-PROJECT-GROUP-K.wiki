@@ -10,6 +10,10 @@ Thursday, 27th of January 2022
 -Make up teams for pair programming (in case of someone being stuck, to hold each other accountable for deadlines and do code review). 
 
 
+|Name | Programming Expertise | Role | Teammate |
+|-----|-----------------------|------|----------|
+
+
 [Supplementary information : Sunday, 23rd of January 2022 ]
 -----------------------------------------------------------
 
