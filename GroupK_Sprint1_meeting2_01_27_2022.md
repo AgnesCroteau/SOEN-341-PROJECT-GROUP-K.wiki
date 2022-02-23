@@ -12,6 +12,7 @@ Thursday, 27th of January 2022
 
 |Name | Programming Expertise | Role | Teammate |
 |-----|-----------------------|------|----------|
+|Emilie|SOEN 287 Front End and Back End, Hosting on AWS. New to GitHub.|Front end|Nolan - Agnès|
 
 
 [Supplementary information : Sunday, 23rd of January 2022 ]
