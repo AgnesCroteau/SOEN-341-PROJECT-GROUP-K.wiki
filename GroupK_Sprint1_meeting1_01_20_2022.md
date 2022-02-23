@@ -22,6 +22,13 @@ Attended by Emilie, Agnes, Huy-Long, Joe, Nolan, Francis
 | Emilie Rosenthal-Bustamante | 40134421  | SOEN 287 Front End and Back End, Hosting on AWS. New to GitHub.  | 5 courses this semester, but will definitely allocate time for this project. Sundays are my free days.  | 
 
 
+Next Meeting: 
+Give each other roles 
+Task breakdown (with roles for each member)
+Plan for next sprint 
+Fill out scrum boards with user stories 
+
+
 
 [Complementary information : First tutorial SA, 21st of January 2022 ] 
 ----------------------------------------------------------------------
