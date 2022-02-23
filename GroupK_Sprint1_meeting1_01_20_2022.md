@@ -13,9 +13,8 @@ Attended by Emilie, Agnes, Huy-Long, Joe, Nolan, Francis
 
 
 
-
-Tutorial SA, 21st of January 2022
-=================================
+[Complementary information : First tutorial SA, 21st of January 2022 ] 
+----------------------------------------------------------------------
 
 Booked Time Slot :  12:45
 Attendance for Group K : Joe, Emilie, Nolan, Agnes
@@ -43,8 +42,8 @@ End of the meeting.
 
 
 
-Meeting immediately afterwards:
-===============================
+[ Complementary information : Meeting immediately afterwards ]
+--------------------------------------------------------------
 
 Agile, Scrum vs Kanban (?) to research.
 
