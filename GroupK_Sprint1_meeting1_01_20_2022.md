@@ -23,10 +23,10 @@ Attended by Emilie, Agnes, Huy-Long, Joe, Nolan, Francis
 
 
 Next Meeting: 
-Give each other roles 
-Task breakdown (with roles for each member)
-Plan for next sprint 
-Fill out scrum boards with user stories 
+-Give each other roles 
+-Task breakdown (with roles for each member)
+-Plan for next sprint 
+-Fill out scrum boards with user stories 
 
 
 
