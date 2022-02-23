@@ -74,24 +74,6 @@ Jira to setup and research (Nolan, Joe, Agnes).
 
 
 
-Sunday, 23rd of January 2022
-============================
-
-1) **What is React?**. It is a  "open-source JavaScript library that is used for building user interfaces specifically for single-page applications."  
---> Invented by Facebook (now Meta).
---> Why use it : 2 students in the team have experience with it. 
---> Learning curve needed for other students : significant but  tutorials exist online.  
-
-2) **What is Gatsby?**  It is a full-stack front-end framework.  Experimented developers called it awesome, higher level, etc. 
---> Anecdotal : I know 1 person who used it.  But the person is not very available to teach. 
---> All the team members will have a PRESUMABLY steep learning curve to handle it. 
-
-
-My (Agnes) take on it : 
-React ("easier but not Xtremely easy") or Gatsby ("Powerful but demanding")? 
-Team decision to be made shortly.
-**Please let me know if edits are needed!**
-
 
 
 
