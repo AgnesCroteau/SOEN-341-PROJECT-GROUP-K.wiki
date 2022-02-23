@@ -17,8 +17,8 @@ Attended by Emilie, Agnes, Huy-Long, Joe, Nolan, Francis
 | Agnès Croteau  | 26720927 | SOEN287, GitHub, Bash | 5 courses but will be serious |
 | Joe El-Khoury  | 40173108 | SOEN 287, Software Automation Internship (HTML, XML, Python), Familiar with Github | 5 courses, but will try to be available whenever I can, mostly on weekends and during evenings. |
 | Huy-Long Tran  | 40076313 | None regarding web development. Beginner to Github. Knows a bit of python/micropython.| Mostly available on the afternoon and weekends.|
-| Francis Castagna Narcisse | 40097641 | Familiar with github, know basic HTML, CSS, JS and React from playing with them. Very good with Python| BAvailable mostly at night to work on the project and during the day for meetings. |
-| Kelly Acoca | 27531389 | KellyA | Programmer & Technical Writer |
+| Francis Castagna Narcisse | 40097641 | Familiar with github, know basic HTML, CSS, JS and React from playing with them. Very good with Python| Available mostly at night to work on the project and during the day for meetings. |
+| Kelly Acoca | 27531389 | C++, Java, and basic python. Familiar with Github| Busy, but I’ll do my best to learn web development!|
 | Emilie Rosenthal-Bustamante | 40134421  | emrb9  | Front-End Programmer | 
 
 
