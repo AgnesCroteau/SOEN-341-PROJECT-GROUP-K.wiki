@@ -20,11 +20,39 @@ Thursday, 27th of January 2022
 |Huy-Long Tran| None regarding web development. Beginner to Github. Knows a bit of python/micropython.| Front-end programmer | Joe|
 |Kelly| C++, Java, and basic python. Familiar with Github | Back-end. President of Writing Department (make sure meeting minutes and Wiki are ok)| Francis|
 
+Have user stories:
+------------------
+
+WRITE THEM HERE FOR NOW (NOLAN), BUT WE WANT THEM IN ISSUES
+
+As a user, I want a homepage that will welcome me, because I want to navigate on the website
+
+As a user, I want to browse items, because I want to choose which Item I’ll buy
+
+As a user, I want to add items to cart, because I want to keep track of my order
+
+As a user, I want to place an order, because I want to receive the things I bought
+
+As a user, I want to review my orders once placed, because I want to see their status update.
+
+As a user, I want to customize my profile to include information that could be easily processed without re-typing them during checkout.
+
+As an admin, I want to add and delete items to the website, because I want to manage my catalog
+
+As an admin, I want to see all the orders placed, because I want to complete them
+
+ For next meeting:
+
+DO ~5hr OF REACT OR NODE JS TUTORIAL (everyone)
+Set-up back-end required files on github (Francis)
+Write user stories (Nolan)
+Design web (Francis)
+Get to know what the file to submit is and complete it (Kelly)
 
 
 
 
-[Supplementary information : Sunday, 23rd of January 2022 ]
+[Complementary information : Sunday, 23rd of January 2022 ]
 -----------------------------------------------------------
 
 1) **What is React?**. It is a  "open-source JavaScript library that is used for building user interfaces specifically for single-page applications."  
