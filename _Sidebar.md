@@ -8,4 +8,4 @@
 * [Sprint 4]()
 
 **Other**
-[Acceptance Tests](https://github.com/AgnesCroteau/SOEN-341-PROJECT-GROUP-K/wiki/Acceptance-Tests)
+* [Acceptance Tests](https://github.com/AgnesCroteau/SOEN-341-PROJECT-GROUP-K/wiki/Acceptance-Tests)
