@@ -19,7 +19,7 @@ Attended by Emilie, Agnes, Huy-Long, Joe, Nolan, Francis
 | Huy-Long Tran  | 40076313 | None regarding web development. Beginner to Github. Knows a bit of python/micropython.| Mostly available on the afternoon and weekends.|
 | Francis Castagna Narcisse | 40097641 | Familiar with github, know basic HTML, CSS, JS and React from playing with them. Very good with Python| Available mostly at night to work on the project and during the day for meetings. |
 | Kelly Acoca | 27531389 | C++, Java, and basic python. Familiar with Github| Busy, but I’ll do my best to learn web development!|
-| Emilie Rosenthal-Bustamante | 40134421  | emrb9  | Front-End Programmer | 
+| Emilie Rosenthal-Bustamante | 40134421  | SOEN 287 Front End and Back End, Hosting on AWS. New to GitHub.  | 5 courses this semester, but will definitely allocate time for this project. Sundays are my free days.  | 
 
 
 
