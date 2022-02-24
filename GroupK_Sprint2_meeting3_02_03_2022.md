@@ -15,20 +15,23 @@ What we talked about:
 
 - Switch to Devops (if Francis does it by next week, and get us on board)
 	
---- Advantage of devops: Has epics AND everyone can see scrumboard (unlike Jetbrains solution)
+- Advantage of devops: Has epics AND everyone can see scrumboard (unlike Jetbrains solution)
 
-Design web (sketches that respect users stories)
-Do the tasks in progress from Scrum Board
+- Design web (sketches that respect users stories)
+
+- Do the tasks in progress from Scrum Board
 
 
 
 Development task division:
+--------------------------
 7- Joe
 12 - Nolan
 13 - Francis
 8 -  Agnès
 24 - Nolan
 
-Transfer meetings notes
- to wiki (organize) - AGNES
+- Transfer meetings notes
+
+- to wiki (organize) - AGNES (done.)
 
