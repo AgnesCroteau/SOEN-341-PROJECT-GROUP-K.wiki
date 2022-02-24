@@ -38,8 +38,8 @@ To do before February 23rd:
 - Update the meetings minutes (on the github) (Agnès: DONE)
 
 
-INCLUDE THIS IN THE MINUTES NOTES: 
-----------------------------------
+To do: Make sure we include the following": 
+-------------------------------------------
 
 Two acceptance test suites:
 ---------------------------
@@ -57,7 +57,7 @@ Some risks and possible countermeasures:
 
 
 !!! SUMMARY OF PLAN FOR NEXT SPRINT!!! :
------------------------------------------
+========================================
 
 - For the next sprint, we will implement the following features:
 
