@@ -7,7 +7,8 @@
 
 **Sprint 2**
 * [Meeting 1](https://github.com/AgnesCroteau/SOEN-341-PROJECT-GROUP-K/wiki/GroupK_Sprint2_meeting3_02_03_2022)
-* [Meeting 2](https://github.com/AgnesCroteau/SOEN-341-PROJECT-GROUP-K/wiki/GroupK_Sprint2_meeting3_02_10_2022)
+* [Meeting 2](https://github.com/AgnesCroteau/SOEN-341-PROJECT-GROUP-K/wiki/GroupK_Sprint2_meeting4_02_10_2022)
+* [Meeting 3](https://github.com/AgnesCroteau/SOEN-341-PROJECT-GROUP-K/wiki/GroupK_Sprint2_meeting5_02_17_2022)
 
 **Sprint 3**
 * [Meeting 1]()
