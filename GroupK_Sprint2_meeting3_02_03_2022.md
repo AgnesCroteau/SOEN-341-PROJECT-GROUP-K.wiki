@@ -26,9 +26,13 @@ What we talked about:
 Development task division:
 --------------------------
 7- Joe
+
 12 - Nolan
+
 13 - Francis
+
 8 -  Agnès
+
 24 - Nolan
 
 - Transfer meetings notes
