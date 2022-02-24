@@ -23,6 +23,7 @@ For next week:
 - User stories from Azure devops as github issues
 
 - Transfer tasks from Azure to Github
+
 		^Maybe not because we already wrote all this on Azure DevOps
 
 - Allocate points to tasks (Francis & Kelly)
