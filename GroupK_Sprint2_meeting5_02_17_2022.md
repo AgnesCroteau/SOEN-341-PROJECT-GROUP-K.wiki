@@ -56,19 +56,18 @@ Some risks and possible countermeasures:
 - Talk about the importance and consequences of each risk.
 
 
-!!! SUMMARY OF PLAN FOR NEXT SPRINT!!! :
+SUMMARY OF PLAN FOR NEXT SPRINT!!! :
 ========================================
 
-- For the next sprint, we will implement the following features:
+For the next sprint, we will implement the following features:
 
 
-	Sprint 3: As a user I want to add items to the shopping cart
-
+Sprint 3: As a user I want to add items to the shopping cart:
+-----------------------------------------------
 
 
 
 Here are some tasks related to this user story:
------------------------------------------------
 
 - Create alert message offering to create an account when an unregistered user tries to place an order
 
@@ -81,12 +80,10 @@ Here are some tasks related to this user story:
 - Create orders list for users that have placed orders
 
 
-	Sprint 3: As a seller I want to post an ad about a product to the application
-
-
+Sprint 3: As a seller I want to post an ad about a product to the application
+-----------------------------------------------
 
 Here are some tasks related to this user story:
------------------------------------------------
 
 - Link the form to create an account to the database, which will hold information about the users
 
