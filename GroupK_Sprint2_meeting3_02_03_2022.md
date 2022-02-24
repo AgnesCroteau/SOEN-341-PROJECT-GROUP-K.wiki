@@ -8,7 +8,7 @@ Thursday, 3rd of February 2022
 
 - Set-up back-end required files on github (Francis)
 
-- Design web (Francis)
+- Design web on Figma (Kelly & Francis)
 
 What we talked about:
 ---------------------
@@ -30,6 +30,8 @@ Development task division:
 12 - Nolan
 
 13 - Francis
+
+60 - Kelly
 
 8 -  Agnès
 
