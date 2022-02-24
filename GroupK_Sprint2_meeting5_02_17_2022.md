@@ -64,20 +64,29 @@ Some risks and possible countermeasures:
 _Sprint 3: As a user I want to add items to the shopping cart_
 
 Here are some tasks related to this user story:
+-----------------------------------------------
 
-Create alert message offering to create an account when an unregistered user tries to place an order
-Link the “add to cart” button to a cart variable which will hold data for the content of cart for all pages
-Create a user interface for the cart
-Create a button which will place an order in the database
-Create orders list for users that have placed orders
+- Create alert message offering to create an account when an unregistered user tries to place an order
+
+- Link the “add to cart” button to a cart variable which will hold data for the content of cart for all pages
+
+- Create a user interface for the cart
+
+- Create a button which will place an order in the database
+
+- Create orders list for users that have placed orders
 
 
-Sprint 3: As a seller I want to post an ad about a product to the application
+_Sprint 3: As a seller I want to post an ad about a product to the application_
+
 
 Here are some tasks related to this user story:
+-----------------------------------------------
 
-Link the form to create an account to the database, which will hold information about the users
-Create a form for registered sellers to put an item on sale
-Create an interface that shows all the items I have placed on sale
+- Link the form to create an account to the database, which will hold information about the users
 
-These user stories are listed as milestones on github.
+- Create a form for registered sellers to put an item on sale
+
+- Create an interface that shows all the items I have placed on sale
+
+- These user stories are listed as milestones on github.
