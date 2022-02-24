@@ -59,7 +59,7 @@ Some risks and possible countermeasures:
 !!! SUMMARY OF PLAN FOR NEXT SPRINT!!! :
 -----------------------------------------
 
--> For the next sprint, we will implement the following features:
+- For the next sprint, we will implement the following features:
 
 _Sprint 3: As a user I want to add items to the shopping cart_
 
