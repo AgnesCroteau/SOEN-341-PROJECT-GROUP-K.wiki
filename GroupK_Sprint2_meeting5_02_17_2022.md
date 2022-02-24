@@ -38,7 +38,7 @@ To do before February 23rd:
 - Update the meetings minutes (on the github) (Agnès: DONE)
 
 
-To do: Make sure we include the following": 
+To do: Make sure we include the following: 
 -------------------------------------------
 
 Two acceptance test suites:
