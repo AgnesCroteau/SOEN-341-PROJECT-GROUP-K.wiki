@@ -56,7 +56,7 @@ Some risks and possible countermeasures:
 - Talk about the importance and consequences of each risk.
 
 
-*** Summary of plan for next sprint *** :
+!!! SUMMARY OF PLAN FOR NEXT SPRINT!!! :
 -----------------------------------------
 
 -> For the next sprint, we will implement the following features:
