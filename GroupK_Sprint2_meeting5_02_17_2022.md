@@ -1,33 +1,48 @@
 Thursday, 17th of February 
 ==========================
 
- What we haven’t done from last meeting :
+What we haven’t done from last meeting :
+-----------------------------------------
 
-Set-up back-end required files on github (Francis)
-Allocate points to tasks (Francis & Kelly)
+- Set-up back-end required files on github (Francis)
+
+- Allocate points to tasks (Francis & Kelly)
 
 What we did:
-We did our tasks listed on the Scrum Board (Azure devops)
-Pair programming (Kelly, Nolan, Agnès)
-Pull requests reviews of tasks there were completed
-Setting up development environment on personal machine
+------------
+
+- We did our tasks listed on the Scrum Board (Azure devops)
+
+- Pair programming (Kelly, Nolan, Agnès)
+
+- Pull requests reviews of tasks there were completed
+
+- Setting up development environment on personal machine
 
 For next week:
+--------------
 
-Do the tasks on Scrum board
-Copy this in the wiki
+- Do the tasks on Scrum board
+
+- Copy this in the wiki
 
 To do before February 23rd:
+---------------------------
 
-Create 2 acceptance test suites (Emilie)
-Identify some risks with importance and consequences and possible countermeasure (Kelly)
-Summarize your plan for the next sprint (elaboration on the user stories, the implementation and the testing..) (Nolan - THINK OF A PLAN)
-Update the meetings minutes (on the github) (Agnès)
+- Create 2 acceptance test suites (Emilie)
+
+- Identify some risks with importance and consequences and possible countermeasure (Kelly)
+
+- Summarize your plan for the next sprint (elaboration on the user stories, the implementation and the testing..) (Nolan - THINK OF A PLAN)
+
+- Update the meetings minutes (on the github) (Agnès: DONE)
 
 
 INCLUDE THIS IN THE MINUTES NOTES: 
+----------------------------------
 
-Two acceptance test suites
+Two acceptance test suites:
+---------------------------
 
 GO CHECK THE .DOCX FROM EMILIE (I SENT IT TO YOU, AGNÈS, ON DISCORD)
 
@@ -35,13 +50,16 @@ GO CHECK THE .DOCX FROM EMILIE (I SENT IT TO YOU, AGNÈS, ON DISCORD)
 
 2- Series of action for testing and expected behavior:
 
-Some risks and possible countermeasures
+Some risks and possible countermeasures:
+----------------------------------------
 
-Talk about the importance and consequences of each risk.
+- Talk about the importance and consequences of each risk.
 
-Summary of plan for next sprint:
 
-For the next sprint, we will implement the following features:
+*** Summary of plan for next sprint *** :
+-----------------------------------------
+
+-> For the next sprint, we will implement the following features:
 
 Sprint 3: As a user I want to add items to the shopping cart
 
