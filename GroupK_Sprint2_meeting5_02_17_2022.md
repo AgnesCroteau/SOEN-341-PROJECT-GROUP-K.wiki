@@ -61,7 +61,8 @@ Some risks and possible countermeasures:
 
 - For the next sprint, we will implement the following features:
 
-		^ Sprint 3: As a user I want to add items to the shopping cart
+
+	Sprint 3: As a user I want to add items to the shopping cart
 
 
 
@@ -80,7 +81,7 @@ Here are some tasks related to this user story:
 - Create orders list for users that have placed orders
 
 
-		^ Sprint 3: As a seller I want to post an ad about a product to the application
+	Sprint 3: As a seller I want to post an ad about a product to the application
 
 
 
