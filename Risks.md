@@ -1,5 +1,3 @@
-RISKS 
-=====
 
 Risk 1: Cybersecurity issues with easy password
 -----------------------------------------------
