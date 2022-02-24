@@ -35,6 +35,9 @@ Development task division:
 
 24 - Nolan
 
+Moreover:
+---------
+
 - Transfer meetings notes
 
 - to wiki (organize) - AGNES (done.)
