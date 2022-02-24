@@ -77,7 +77,8 @@ Here are some tasks related to this user story:
 - Create orders list for users that have placed orders
 
 
-_Sprint 3: As a seller I want to post an ad about a product to the application_
+		^_Sprint 3: As a seller I want to post an ad about a product to the application_
+
 
 
 Here are some tasks related to this user story:
