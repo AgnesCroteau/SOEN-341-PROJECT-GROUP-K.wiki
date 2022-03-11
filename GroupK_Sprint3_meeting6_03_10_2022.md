@@ -3,9 +3,10 @@ Thursday, 10th of March, 2022
 
 Attended by : Nolan, Francis, Kelly, Joe, Agnes, Jimmy (via Discord), Emilie (via Discord)
 
-Quick description of where we are at (Nolan).
+_Quick description of where we are at (Nolan)._
 
 Still to implement : 
+--------------------
 - Manage profile
 - Add to cart 
 
