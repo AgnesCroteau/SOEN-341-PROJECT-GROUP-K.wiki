@@ -12,22 +12,20 @@ Still to implement (more details at the end):
 
 Some explanations of what has been done so far during sprint 3: 
 ---------------------------------------------------------------
--> Database: Francis and Nolan have successfully set it up.
-Connected to, works/ talks with the API which has also been set up and which also talks to the front end.
-Via HTTP requests.
+- Database: Francis and Nolan have successfully set it up.
+- This database is connected to / works with / talks with an API which has also been successfully set up and by Nolan and Francis.
+- This API also talks to the front end Via HTTP requests.
+- What was previously called "Dummy data" is now replaced by the database (DB)
+- How to access DB ? Use fetch (from React) inside App.js
+- DB will have tables to isolate clients, admins, and items.
+- DB works a little like a text, or XML file.
 
-Dummy data is replaced by the database (DB)
-How to access DB ? Use fetch (from React) inside App.js
-
-DB will have tables to isolate clients, admins, and items.
-(A little like text or XML file).
-
-Tasks update & distribution: 
-https://dev.azure.com/fcastag/SOEN341-Shopping-Website/_sprints/taskboard/SOEN341-Shopping-Website%20Team/SOEN341-Shopping-Website/Sprint%201
+Tasks update & distribution:
+---------------------------- 
 
 - Make sure the front end handles the creation of an account and places it in DB.
 - Placing orders (taking care of task dependencies, #82 and #86)
-- Trouble shooting of website which currently keeps on loading (localhost3000)…
+- Trouble shooting of website which currently keeps on loading (localhost3000) [EDIT : DONE! ]
 - Sign in task #87 : Assigned to Agnes
 - #84 : Francis
 - #92 : Nolan and Francis
@@ -35,7 +33,8 @@ https://dev.azure.com/fcastag/SOEN341-Shopping-Website/_sprints/taskboard/SOEN34
 - #86 : Jimmy
 - #89 : Emilie
 
+[https://dev.azure.com/fcastag/SOEN341-Shopping-Website/_sprints/taskboard/SOEN341-Shopping-Website%20Team/SOEN341-Shopping-Website/Sprint%201](https://dev.azure.com/fcastag/SOEN341-Shopping-Website/_sprints/taskboard/SOEN341-Shopping-Website%20Team/SOEN341-Shopping-Website/Sprint%201)
 
-Running out of time, more info shared on Discord whenever needed.
+_Running out of time, more info shared on Discord whenever needed._
 
-NOTE : If code is under PR, accept it before modifying it.  Also, it is better to create new branches.
+_NOTE : If code is under PR, accept it before modifying it.  Also, it is better to create new branches._
