@@ -1,8 +1,7 @@
-March 10th, 2022
+Thursday, 10th of March, 2022
+=============================
 
-
-Present : Nolan, Francis, Kelly, Joe, Agnes, Jimmy (via Discord), Emilie (via Discord)
-
+Attended by : Nolan, Francis, Kelly, Joe, Agnes, Jimmy (via Discord), Emilie (via Discord)
 
 Quick description of where we are at (Nolan).
 
