@@ -26,6 +26,10 @@ Tasks update & distribution:
 - Make sure the front end handles the creation of an account and places it in DB.
 - Placing orders (taking care of task dependencies, #82 and #86)
 - Trouble shooting of website which currently keeps on loading (localhost3000) [EDIT : DONE! ]
+
+_Moreover [1]_
+
+
 - Sign in task #87 : Assigned to Agnes
 - #84 : Francis
 - #92 : Nolan and Francis
@@ -33,7 +37,7 @@ Tasks update & distribution:
 - #86 : Jimmy
 - #89 : Emilie
 
-[https://dev.azure.com/fcastag/SOEN341-Shopping-Website/_sprints/taskboard/SOEN341-Shopping-Website%20Team/SOEN341-Shopping-Website/Sprint%202](https://dev.azure.com/fcastag/SOEN341-Shopping-Website/_sprints/taskboard/SOEN341-Shopping-Website%20Team/SOEN341-Shopping-Website/Sprint%202)
+[1] [https://dev.azure.com/fcastag/SOEN341-Shopping-Website/_sprints/taskboard/SOEN341-Shopping-Website%20Team/SOEN341-Shopping-Website/Sprint%202](https://dev.azure.com/fcastag/SOEN341-Shopping-Website/_sprints/taskboard/SOEN341-Shopping-Website%20Team/SOEN341-Shopping-Website/Sprint%202)
 
 _Running out of time, more info shared on Discord whenever needed._
 
