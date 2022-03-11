@@ -27,10 +27,10 @@ Tasks update & distribution:
 - Placing orders (taking care of task dependencies, #82 and #86)
 - Trouble shooting of website which currently keeps on loading (localhost3000) [EDIT : DONE! ]
 
-_Moreover [1]_
+_Moreover [1] :_
+----------------
 
-
-- Sign in task #87 : Assigned to Agnes
+- Link sign up page to a request that will write a new account in the database #87 : assigned to Agnes ()
 - #84 : Francis
 - #92 : Nolan and Francis
 - #93 : Kelly (to clarify)
