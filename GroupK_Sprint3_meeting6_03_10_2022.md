@@ -5,14 +5,14 @@ Attended by : Nolan, Francis, Kelly, Joe, Agnes, Jimmy (via Discord), Emilie (vi
 
 _Quick description of where we are at (Nolan)._
 
-Still to implement : 
---------------------
+Still to implement (more details at the end): 
+---------------------------------------------
 - Manage profile
 - Add to cart 
 
-Some explanations : 
-
-Database: Francis and Nolan have set it up.
+Some explanations of what has been done so far during sprint 3: 
+---------------------------------------------------------------
+-> Database: Francis and Nolan have successfully set it up.
 Connected to, works/ talks with the API which has also been set up and which also talks to the front end.
 Via HTTP requests.
 
