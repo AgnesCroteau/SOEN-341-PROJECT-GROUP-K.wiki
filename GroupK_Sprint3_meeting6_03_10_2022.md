@@ -30,9 +30,9 @@ Tasks update & distribution:
 _Moreover [1] :_
 ----------------
 
-- Link sign up page to a request that will write a new account in the database #87 : assigned to Agnes ()
-- #84 : Francis
-- #92 : Nolan and Francis
+- Link sign up page to a request that will write a new account in the database (#87) : Agnes 
+- Different tasks related to the creation of API end point and the database (order, new profile, update profile) (#82, #84, #92) : Francis
+- -"- #92 : Nolan will help Francis
 - #93 : Kelly (to clarify)
 - #86 : Jimmy
 - #89 : Emilie
