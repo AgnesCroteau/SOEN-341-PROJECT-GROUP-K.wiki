@@ -62,6 +62,13 @@
 | **Input**: The logged in user selects “Cart” in the navigation bar.<br/> **Expected Output**: The user is redirected to the checkout page and can review all added products in cart.| **N/A** | 
 
 
+***
+
+## Sellers posting ad about products on the application
+|Successful Test Case|Unsuccessful Test Case|
+| ------------- | ------------- | 
+| **Input**: A logged in user selects an item that is in stock to add to cart. The user selects “Add to cart”.<br/> **Expected Output**: The item appears in the user’s cart/checkout page. | **N/A** | 
+| **Input**: The logged in user selects “Cart” in the navigation bar.<br/> **Expected Output**: The user is redirected to the checkout page and can review all added products in cart.| **N/A** | 
 
 
 
