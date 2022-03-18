@@ -1,3 +1,8 @@
+# Acceptance test suites for the user stories: Browse Items and Manage Profile
+
+* A series of action done by the tester/user and the expected behaviour of the website. 
+* We must create a successful and unsuccessful acceptance test.
+
 ## User Authentication
 |Successful Test Case|Unsuccessful Test Case|
 | ------------- | ------------- | 
