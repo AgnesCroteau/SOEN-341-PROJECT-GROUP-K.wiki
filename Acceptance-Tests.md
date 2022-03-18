@@ -19,10 +19,10 @@
 ## Manage Profile
 |Successful Test Case|Unsuccessful Test Case|
 | ------------- | ------------- | 
-| **Input**: User selects log in. (VALID CREDENTIALS)<br/> **Expected Output**: User is redirected to profile page. |**Input**: User selects log in. (INVALID CREDENTIALS)<br/> **Expected Output**: User is prompted to retry log in; Error Message “Invalid credentials”. |
-| **Input**: User selects the edit button.<br/> **Expected Output**: The user is taken to the appropriate revision page. | **N/A** |
+| **Input**: User selects log in (VALID CREDENTIALS).<br/> **Expected Output**: User is redirected to profile page. |**Input**: User selects log in (INVALID CREDENTIALS).<br/> **Expected Output**: User is prompted to retry log in; Error Message “Invalid credentials”. |
+| **Input**: User selects the edit button on the profile page.<br/> **Expected Output**: The user is taken to the appropriate revision page. | **N/A** |
 | **Input**: Once the user completes the modifications in the revision page, the user selects save.<br/> **Expected Output**: The user is returned to their profile page and the revision tab is closed. After the update is registered, the user’s data takes precedence. | **N/A** |
-|**Input**: The user selects the cancel button.<br/> **Expected Output**: The user's modification is disregarded. The user is returned to their profile page and the revision tab is closed. No update made. | **N/A**  |
+|**Input**: The user selects the cancel button on the revision page.<br/> **Expected Output**: The user's modification is disregarded. The user is returned to their profile page and the revision tab is closed. No update made. | **N/A**  |
 
 
 ***
@@ -41,3 +41,15 @@
 | ------------- | ------------- | 
 | **Input**: User selects Sign up on Log In page.<br/> **Expected Output**: User is redirected to the Registration page. | **N/A** | 
 | **Input**: Valid email and password.<br/> **Expected Output**: User has successfully Signed Up. | **Input**: Invalid email address OR password.<br/> **Expected Output**: Error Message “Please enter a valid email and password”. | 
+
+
+***
+
+## Retrieve order (USER)
+|Successful Test Case|Unsuccessful Test Case|
+| ------------- | ------------- | 
+| **Input**: A logged in user selects “Cart” (PRODUCTS IN CART).<br/> **Expected Output**: The user is redirected to the “Cart” page and can view products added to cart (order summary). | **N/A** | 
+| **Input**: A logged in user selects “Cart” (EMPTY CART).<br/> **Expected Output**: The user is redirected to the “Cart” page and can view a message on screen “Your cart is empty”.| **N/A** | 
+
+
+
