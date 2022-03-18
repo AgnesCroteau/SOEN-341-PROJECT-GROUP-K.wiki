@@ -19,8 +19,6 @@
 ## Manage Profile
 |Successful Test Case|Unsuccessful Test Case|
 | ------------- | ------------- | 
-|**Input**: Valid Log In credentials.<br/> **Expected Output**: User is redirected to profile page. |**Input**: Invalid Log In credentials.<br/> **Expected Output**: Error Message “Invalid credentials”. | 
-| **Input**: User selects Log In/Sign Up icon.<br/> **Expected Output**: User is redirected to Log In page and has the option to select Sign Up.|**N/A**| 
 | **Input**: User selects Sign up on Log In page.<br/> **Expected Output**: User is redirected to the Registration page. | **N/A** | 
 | **Input**: Valid email and password.<br/> **Expected Output**: User has successfully Signed Up. | **Input**: Invalid email address and password.<br/> **Expected Output**: Error Message “Please enter a valid email and password”. | 
 | **Input**: User selects log off.<br/> **Expected Output**: The user is redirected to main page. |**N/A**| 
@@ -28,3 +26,13 @@
 | **Input**: User selects the edit button.<br/> **Expected Output**: The user is taken to the appropriate revision page. | **N/A** |
 | **Input**: Once the user completes the modifications in the revision page, the user selects save.<br/> **Expected Output**: The user is returned to their profile page and the revision tab is closed. After the update is registered, the user’s data takes precedence. | **N/A** |
 |**Input**: The user selects the cancel button.<br/> **Expected Output**: The user's modification is disregarded. The user is returned to their profile page and the revision tab is closed. No update made. | **N/A**  |
+
+
+***
+
+## User Authentication
+|Successful Test Case|Unsuccessful Test Case|
+| ------------- | ------------- | 
+| **Input**: A logged in user selects Log In/Sign Up icon.<br/> **Expected Output**: User is redirected to Log In page and has the option to select Sign Up.|**N/A**| 
+| **Input**: Both conditions are met (User enters an email and password).<br/> **Expected Output**: System verifies authentication.|**Input**: Conditions are not met (User is missing email or/and password).<br/> **Expected Output**: Error Message “Missing required field”.| 
+| **Input**: Valid Log In credentials (email & password).<br/> **Expected Output**: User is redirected to profile page.|**Input**: Invalid Log In credentials (email OR password).<br/> **Expected Output**: Error Message “Invalid credentials”.| 
