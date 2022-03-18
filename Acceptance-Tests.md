@@ -19,7 +19,7 @@
 ## Manage Profile
 |Successful Test Case|Unsuccessful Test Case|
 | ------------- | ------------- | 
-| **Input**: User selects Sign up on Log In page.<br/> **Expected Output**: User is redirected to the Registration page. | **N/A** | 
+| **Input**: A logged user selects Sign up on Log In page.<br/> **Expected Output**: User is redirected to the Registration page. | **N/A** | 
 | **Input**: Valid email and password.<br/> **Expected Output**: User has successfully Signed Up. | **Input**: Invalid email address and password.<br/> **Expected Output**: Error Message “Please enter a valid email and password”. | 
 | **Input**: User selects log off.<br/> **Expected Output**: The user is redirected to main page. |**N/A**| 
 | **Input**: User selects log in after logging off.<br/> **Expected Output**: User is redirected to profile page. |**N/A** |
@@ -33,6 +33,6 @@
 ## User Authentication
 |Successful Test Case|Unsuccessful Test Case|
 | ------------- | ------------- | 
-| **Input**: A logged in user selects Log In/Sign Up icon.<br/> **Expected Output**: User is redirected to Log In page and has the option to select Sign Up.|**N/A**| 
+| **Input**: User selects Log In/Sign Up icon.<br/> **Expected Output**: User is redirected to Log In page and has the option to select Sign Up.|**N/A**| 
 | **Input**: Both conditions are met (User enters an email and password).<br/> **Expected Output**: System verifies authentication.|**Input**: Conditions are not met (User is missing email or/and password).<br/> **Expected Output**: Error Message “Missing required field”.| 
 | **Input**: Valid Log In credentials (email & password).<br/> **Expected Output**: User is redirected to profile page.|**Input**: Invalid Log In credentials (email OR password).<br/> **Expected Output**: Error Message “Invalid credentials”.| 
