@@ -1,4 +1,4 @@
-# Acceptance test suites for the user stories: Sprint 3
+# Acceptance test suites for the user stories
 
 * A series of action done by the tester/user and the expected behaviour of the website. 
 * We must create a successful and unsuccessful acceptance test.
