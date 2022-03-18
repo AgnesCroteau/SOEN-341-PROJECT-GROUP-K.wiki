@@ -53,3 +53,15 @@
 
 
 
+***
+
+## Adding items to the shopping cart
+|Successful Test Case|Unsuccessful Test Case|
+| ------------- | ------------- | 
+| **Input**: A logged in user selects an item that is in stock to add to cart. The user selects “Add to cart”.<br/> **Expected Output**: The item appears in the user’s cart/checkout page. | **Input**: A logged in user selects an item that is out of stock to add to cart. The user selects “Add to cart”.<br/> **Expected Output**: The “Add to cart” is disabled when the item is out of stock.| 
+| **Input**: The logged in user selects “Cart” in the navigation bar.<br/> **Expected Output**: The user is redirected to the checkout page and can review all added products in cart.| **N/A** | 
+
+
+
+
+
