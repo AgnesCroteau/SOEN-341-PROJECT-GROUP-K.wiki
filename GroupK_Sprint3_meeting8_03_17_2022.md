@@ -1,8 +1,9 @@
 Thursday, 17th of March 2022
 ============================
 
-Attended by Nolan, Kelly, Emilie, Francis, Joe, Jimmy
-Absent : Agnes
+- Attended by Nolan, Kelly, Emilie, Francis, Joe, Jimmy
+
+- Absent : Agnes
 
 [x] - 3 out of 4 features (Browse items, Add to Cart, Manage profile) (0.5)
 
