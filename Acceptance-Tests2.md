@@ -36,15 +36,3 @@
 | ------------- | ------------- | 
 | **Input**: A logged in user selects an item that is in stock to add to cart. The user selects “Add to cart”.<br/> **Expected Output**: The item appears in the user’s cart/checkout page. | **Input**: A logged in user selects an item that is out of stock to add to cart. The user selects “Add to cart”.<br/> **Expected Output**: The “Add to cart” is disabled when the item is out of stock.| 
 | **Input**: The logged in user selects “Cart” in the navigation bar.<br/> **Expected Output**: The user is redirected to the checkout page and can review all added products in cart.| **N/A** | 
-
-
-***
-
-## Sellers posting ad about products on the application
-|Successful Test Case|Unsuccessful Test Case|
-| ------------- | ------------- | 
-| **Input**: A logged in seller selects “Add a product” on the “Inventory” page.<br/> **Expected Output**: The seller is redirected to the “Add a product” page and is prompted for product details (product name, image, SKU, description, quantity, and price). | **N/A** | 
-| **Input**: The seller selects “Save changes” after completing all required fields on the “Add a product” page.<br/> **Expected Output**: The seller’s “Inventory” page reflects the saved changes. Customers can view and search for the newly added product in the "Browse Items" page.| **N/A** | 
-
-
-
