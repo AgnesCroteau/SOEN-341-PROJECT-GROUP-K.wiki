@@ -5,6 +5,9 @@ Thursday, 17th of March 2022
 
 - Absent : Agnes
 
+Checklist of remaining tasks before completing Sprint 3
+-------------------------------------------------------
+
 [x] - 3 out of 4 features (Browse items, Add to Cart, Manage profile) (0.5)
 
 [x] - Issues to represent user stories (Nolan)
