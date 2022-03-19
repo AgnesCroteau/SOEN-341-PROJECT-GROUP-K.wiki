@@ -29,3 +29,5 @@ Checklist of remaining tasks before completing Sprint 3
 [x] - Acceptance tests for all features implemented (all but seller posting ad) (0.5)
 
 ** Think about 4 folders organization -- We can do it in the wiki, so we're all good.
+
+_Note : JUnit could be recommended._
