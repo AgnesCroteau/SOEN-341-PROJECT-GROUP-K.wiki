@@ -6,3 +6,5 @@
 
 - Counter measure #2: The system will not allow it. It will alert the user that the password has already been used. 
 
+- Risk #3: The user 
+
