@@ -9,7 +9,8 @@ Risk #2: If the user tries to edit its password in "manage my profile page" and 
 
 - Counter measure #2: The system will not allow it. It will alert the user that the password has already been used. 
 
-Risk #3: Storing the raw password in the database; major security flaw.If anyone gets access to the database all our users password will be readable
+Risk #3: Storing the raw password in the database; major security flaw. 
+If anyone gets access to the database all our users password will be readable
 -----------------------------------------------------------------------------------------------------------------
 
 - Counter measure #3:  We need to encrypt the password by hashing it (node.bcrypt.js) 
