@@ -10,7 +10,7 @@
 * [Meeting 4](https://github.com/AgnesCroteau/SOEN-341-PROJECT-GROUP-K/wiki/GroupK_Sprint2_meeting4_02_10_2022)
 * [Meeting 5](https://github.com/AgnesCroteau/SOEN-341-PROJECT-GROUP-K/wiki/GroupK_Sprint2_meeting5_02_17_2022)
 * [Acceptance Tests](https://github.com/AgnesCroteau/SOEN-341-PROJECT-GROUP-K/wiki/Acceptance-Tests)
-* [Risks](https://github.com/AgnesCroteau/SOEN-341-PROJECT-GROUP-K/wiki/Risks)
+* [Risks](https://github.com/AgnesCroteau/SOEN-341-PROJECT-GROUP-K/wiki/Risks_(Part_A))
 
 **Sprint 3**
 * [Meeting 6](https://github.com/AgnesCroteau/SOEN-341-PROJECT-GROUP-K/wiki/GroupK_Sprint3_meeting6_03_01_2022)
