@@ -8,7 +8,7 @@ Absents : Emilie, Jimmy
 Reminder :
 ----------
 
-- Agnes must finish her job from Sprint 3, as soon as possible.  A few conflicts remain.
+- Agnes must finish her job from Sprint 3, as soon as possible.  A few conflicts remain. + Make sure ID is unique.
 
 
 Recap of core features:
