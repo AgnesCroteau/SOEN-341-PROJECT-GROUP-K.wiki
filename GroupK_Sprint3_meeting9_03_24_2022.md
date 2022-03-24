@@ -16,7 +16,7 @@ Recap of core features:
 
 - Browse [DONE]
 
-- Add to cart [DONE] [except "See Order", TO COMPLETE -> Who? Not crucial for now. Nolan ? See #102]
+- Add to cart [DONE] [except "See Order", TO COMPLETE -> Who? Not crucial for now. Nolan ? See #95]
 
 - Manage profile [DONE] [except "Sign Up", TO COMPLETE -> Agnes, see #101]
 
@@ -24,5 +24,6 @@ Recap of core features:
 
 - Order Button [TO DO -> Kelly, see #86]
 
+- Cancel Order -> it's a "nice to have", not mandatory.
 
--
+_Please see https://dev.azure.com/fcastag/SOEN341-Shopping-Website/_sprints/taskboard/SOEN341-Shopping-Website%20Team/SOEN341-Shopping-Website/Sprint%203 for more details on your specific task, or if you have questions._
