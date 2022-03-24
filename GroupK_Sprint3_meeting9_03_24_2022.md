@@ -10,5 +10,19 @@ Reminder :
 
 - Agnes must finish her job from Sprint 3, as soon as possible.  A few conflicts remain.
 
-Recap :
--------
+
+Recap of core features:
+-----------------------
+
+- Browse [DONE]
+
+- Add to cart [DONE] [except "See Order", TO COMPLETE -> Who? Not crucial for now.]
+
+- Manage profile [DONE] [except "Sign Up", TO COMPLETE -> Agnes, see #101]
+
+- As a seller, put item on sell [TO DO]
+
+- Order Button [TO DO -> Kelly, see #86]
+
+
+-
