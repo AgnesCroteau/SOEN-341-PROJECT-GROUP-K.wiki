@@ -27,3 +27,5 @@ Recap of core features:
 - Cancel Order -> it's a "nice to have", not mandatory.
 
 _Please see https://dev.azure.com/fcastag/SOEN341-Shopping-Website/_sprints/taskboard/SOEN341-Shopping-Website%20Team/SOEN341-Shopping-Website/Sprint%203 for more details on your specific task, or if you have questions._
+
+Keep up the good work guys! :-)
