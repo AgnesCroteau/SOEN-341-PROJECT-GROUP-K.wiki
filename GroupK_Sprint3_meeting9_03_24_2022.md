@@ -16,7 +16,7 @@ Recap of core features:
 
 - Browse [DONE]
 
-- Add to cart [DONE] [except "See Order", TO COMPLETE -> Who? Not crucial for now.]
+- Add to cart [DONE] [except "See Order", TO COMPLETE -> Who? Not crucial for now. Nolan ? See #102]
 
 - Manage profile [DONE] [except "Sign Up", TO COMPLETE -> Agnes, see #101]
 
