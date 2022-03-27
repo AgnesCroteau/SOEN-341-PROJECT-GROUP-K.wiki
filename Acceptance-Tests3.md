@@ -23,5 +23,6 @@
 ## Check out #
 |Successful Test Case|Unsuccessful Test Case|
 | ------------- | ------------- | 
-| **Input**: A logged in user selects “Check out” on the “Cart” page.<br/> **Expected Output**: The user is redirected to the "check out" page | **N/A** | 
-| **Input**: A logged in user selects “Clear Cart” on the “Cart” page.<br/> **Expected Output**: The user's Cart is now empty and checkout balance is 0.00$| **N/A** | 
+| **Input**: A logged in user selects “Check out” on the “Cart” page.<br/> **Expected Output**: The user is redirected to the "check out" page and can view the order summary (products and pricing). | **N/A** | 
+| **Input**: A logged in user selects "Payment" .<br/> **Expected Output**: The user is redirected to the "payment" page and is prompted for payment credentials. | **N/A** | 
+
