@@ -15,5 +15,5 @@
 ## Removing Items From Cart #
 |Successful Test Case|Unsuccessful Test Case|
 | ------------- | ------------- | 
-| **Input**: A logged in user selects “Remove Item” on a product listed in the “Cart” page.<br/> **Expected Output**: The Cart reflects update. Item is removed and price at checkout reflect update. | **N/A** | 
+| **Input**: A logged in user selects “Remove Item” on a product listed in the “Cart” page.<br/> **Expected Output**: The Cart reflects update. Item is removed and price at checkout reflects update. | **N/A** | 
 | **Input**: A logged in user selects “Clear Cart” on the “Cart” page.<br/> **Expected Output**: The user's Cart is now empty and checkout balance is 0.00$| **N/A** | 
