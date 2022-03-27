@@ -12,7 +12,7 @@
 
 ***
 
-## Sellers posting ad about products on the application #7
+## Removing Items From Cart #7
 |Successful Test Case|Unsuccessful Test Case|
 | ------------- | ------------- | 
 | **Input**: A logged in seller selects “Add a product” on the “Inventory” page.<br/> **Expected Output**: The seller is redirected to the “Add a product” page and is prompted for product details (product name, image, SKU, description, quantity, and price). | **N/A** | 
