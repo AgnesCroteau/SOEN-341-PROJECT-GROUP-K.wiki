@@ -3,7 +3,7 @@
 * A series of action done by the tester/user and the expected behaviour of the website. 
 * We must create a successful and unsuccessful acceptance test.
 
-## User Authentication
+## User Authentication #54
 |Successful Test Case|Unsuccessful Test Case|
 | ------------- | ------------- | 
 | **Input**: User selects Log In/Sign Up icon.<br/> **Expected Output**: User is redirected to Log In page and has the option to select Sign Up.|**N/A**| 
@@ -12,7 +12,7 @@
 
 ***
 
-## User Registration
+## User Registration #24
 |Successful Test Case|Unsuccessful Test Case|
 | ------------- | ------------- | 
 | **Input**: User selects Sign up on Log In page.<br/> **Expected Output**: User is redirected to the Registration page. | **N/A** | 
@@ -21,7 +21,7 @@
 
 ***
 
-## Retrieve order (USER)
+## Retrieve order (USER) #59
 |Successful Test Case|Unsuccessful Test Case|
 | ------------- | ------------- | 
 | **Input**: A logged in user selects “Cart” (PRODUCTS IN CART).<br/> **Expected Output**: The user is redirected to the “Cart” page and can view products added to cart (order summary). | **N/A** | 
@@ -31,7 +31,7 @@
 
 ***
 
-## Adding items to the shopping cart
+## Adding items to the shopping cart #60
 |Successful Test Case|Unsuccessful Test Case|
 | ------------- | ------------- | 
 | **Input**: A logged in user selects an item that is in stock to add to cart. The user selects “Add to cart”.<br/> **Expected Output**: The item appears in the user’s cart/checkout page. | **Input**: A logged in user selects an item that is out of stock to add to cart. The user selects “Add to cart”.<br/> **Expected Output**: The “Add to cart” is disabled when the item is out of stock.| 
