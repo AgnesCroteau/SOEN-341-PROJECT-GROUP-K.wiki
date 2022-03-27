@@ -29,15 +29,17 @@
 
 ***
 
-## View Product Details #
-|Successful Test Case|Unsuccessful Test Case|
-| ------------- | ------------- | 
-| **Input**: A logged in user selects an item on "Browse items" page.<br/> **Expected Output**: The user is redirected to the item's description page and can view the product name, price, description, quantity and add to cart button. | **N/A** | 
-
-***
-
 ##  Cancel Order (USER) #
 |Successful Test Case|Unsuccessful Test Case|
 | ------------- | ------------- | 
 | **Input**: A logged in user selects “My orders” on the “Home Page” page.<br/> **Expected Output**: The user is redirected to the “My orders” page and can view all orders that were placed by user. | **N/A** | 
 | **Input**: A logged in user selects “Cancel Order” on an order that is not yet shipped on the “Orders Page” page.<br/> **Expected Output**: The user’s order is canceled and user receives refund for the canceled order. “Orders” page reflects the changes.| **Input**: A logged in user selects “Cancel Order” on an order that has already been shipped on the “Orders Page” page.<br/> **Expected Output**: The user is unable to cancel order and the "Cancel Order" button is disabled.| 
+
+***
+
+## View Product Details #
+|Successful Test Case|Unsuccessful Test Case|
+| ------------- | ------------- | 
+| **Input**: A logged in user selects an item on "Browse items" page.<br/> **Expected Output**: The user is redirected to the item's description page and can view the product name, price, description, quantity and add to cart button. | **N/A** | 
+
+
