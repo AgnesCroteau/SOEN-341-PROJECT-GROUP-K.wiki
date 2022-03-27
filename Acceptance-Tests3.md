@@ -24,5 +24,18 @@
 |Successful Test Case|Unsuccessful Test Case|
 | ------------- | ------------- | 
 | **Input**: A logged in user selects “Check out” on the “Cart” page.<br/> **Expected Output**: The user is redirected to the "check out" page and can view the order summary (products and pricing). | **N/A** | 
-| **Input**: A logged in user selects "Payment" .<br/> **Expected Output**: The user is redirected to the "payment" page and is prompted for payment credentials. | **N/A** | 
+| **Input**: A logged in user selects "Payment" .<br/> **Expected Output**: The user is redirected to the "payment" page and is prompted for payment credentials. If payment successful the order is placed. | **Input**: A logged in user selects "Payment" .<br/> **Expected Output**: The user is redirected to the "payment" page and is prompted for payment credentials. If payment unsuccessful the order is not placed and user receives error message: "unable to place order at this time". | 
 
+***
+
+## View Product Details #
+|Successful Test Case|Unsuccessful Test Case|
+| ------------- | ------------- | 
+| **Input**: A logged in user selects an item on "Browse items" page.<br/> **Expected Output**: The user is redirected to the item's description page and can view the product name, price, description, quantity and add to cart button. | **N/A** | 
+
+***
+
+## Changing quantity of items in Cart #
+|Successful Test Case|Unsuccessful Test Case|
+| ------------- | ------------- | 
+| **Input**: A logged in user modifies the quantity of the product by selecting the "QTY" drop down.<br/> **Expected Output**: The user's Cart reflects the change of the quantity of products and pricing. | **N/A** | 
