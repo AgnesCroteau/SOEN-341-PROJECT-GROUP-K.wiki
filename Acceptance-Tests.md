@@ -3,7 +3,7 @@
 * A series of action done by the tester/user and the expected behaviour of the website. 
 * We must create a successful and unsuccessful acceptance test.
 
-## Browse Items
+## Browse Items #17
 
 |Successful Test Case|Unsuccessful Test Case|
 | ------------- | ------------- | 
@@ -16,7 +16,7 @@
 
 ***
 
-## Manage Profile
+## Manage Profile #52
 |Successful Test Case|Unsuccessful Test Case|
 | ------------- | ------------- | 
 | **Input**: User selects log in (VALID CREDENTIALS).<br/> **Expected Output**: User is redirected to profile page. |**Input**: User selects log in (INVALID CREDENTIALS).<br/> **Expected Output**: User is prompted to retry log in; Error Message “Invalid credentials”. |
