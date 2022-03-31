@@ -30,7 +30,7 @@ Scrum part of meeting
 
 - In other words, we are slowly ditching DevOps.
 
-- **Nolan created a few tasks on the spot: **
+- **Nolan created a few tasks on the spot:**
 
 - One for Agnes (front-end, potential back end, product edits, check #108)
 
