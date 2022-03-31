@@ -32,5 +32,7 @@ Scrum part of meeting
 
 - **Nolan created a few tasks on the spot:**
 
-- One for front-end, potential back end, product edits, check #108 : (**TODO**: Agnes)
+- ~~One for front-end, potential back end, product edits, check #108~~ : (**TODO**: Agnes)
+
+- 
 
