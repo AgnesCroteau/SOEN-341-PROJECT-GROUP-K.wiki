@@ -48,3 +48,22 @@ Scrum part of meeting
 
 - TLDR : Check our issues!
 
+Quick "overview" of the Project Name Release Documentation
+----------------------------------------------------------
+
+- Big stress but we'll be OK : 
+
+- Important dates : check Moodle but ... _14-17th (????)_ it's coming quick and it's rather big!
+
+- Presentation !! 
+
+- Next meeting, Sunday ??
+
+- Powerpoint, recording... !!
+
+- UML & Architecture diagram : who?
+
+- **ASAP, ANOTHER MEETING WILL BE ARRANGED.. TOMORROW'S TUTORIAL WILL BE ACTUAL WORK !**
+
+
+
