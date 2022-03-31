@@ -10,7 +10,7 @@ User stories restructuration problem
 
 - Epic, user stories, corresponding tasks : Emilie and Nolan did that for all four features, see picture Emilie sent on Discord (to pin?)
 
-- Go to each user story and make sure you have proper story points, description, etc. (_TODO_: Kelly and Nolan)
+- Go to each user story and make sure you have proper story points, description, etc. (**TODO**: Kelly and Nolan)
 
 
 Scrum part of meeting 
