@@ -15,3 +15,8 @@ User stories restructuration problem
 
 Scrum part of meeting 
 ---------------------
+
+- Note on " merge button " : in need of equal distribution when it comes to merge requests, not just Nolan.  We need to "see" the name of everyone!
+
+- We still have to deal with previous decisions in the earlier parts of the project, that were not optimal.
+
