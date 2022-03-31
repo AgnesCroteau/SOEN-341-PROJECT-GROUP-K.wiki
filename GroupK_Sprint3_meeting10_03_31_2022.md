@@ -20,3 +20,5 @@ Scrum part of meeting
 
 - We still have to deal with previous decisions in the earlier parts of the project, that were not optimal.
 
+- "As a seller I want to place a product for sale... "  :  (**TODO**: Jimmy)
+
