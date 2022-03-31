@@ -22,7 +22,7 @@ Scrum part of meeting
 
 - Link the form to add product to the database #97  :  (**TODO**: Jimmy)
 
-[...]
+- {...}
 
 - As usual, refer to https://dev.azure.com/fcastag/SOEN341-Shopping-Website/_sprints/taskboard/SOEN341-Shopping-Website%20Team/SOEN341-Shopping-Website/Sprint%203 
 
