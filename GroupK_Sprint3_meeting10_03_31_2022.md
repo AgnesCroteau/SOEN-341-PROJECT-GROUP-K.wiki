@@ -24,9 +24,13 @@ Scrum part of meeting
 
 - {...}
 
-- **As usual, refer to board on**: https://dev.azure.com/fcastag/SOEN341-Shopping-Website/_sprints/taskboard/SOEN341-Shopping-Website%20Team/SOEN341-Shopping-Website/Sprint%203  
+- As usual, you can always refer to the board on: https://dev.azure.com/fcastag/SOEN341-Shopping-Website/_sprints/taskboard/SOEN341-Shopping-Website%20Team/SOEN341-Shopping-Website/Sprint%203  
 
--However, the following (starting today) is **ONLY** inside the issues on our GitHub Repo: https://github.com/AgnesCroteau/SOEN-341-PROJECT-GROUP-K/issues
+- However, the following (starting today) is **ONLY** inside the issues on our GitHub Repo: https://github.com/AgnesCroteau/SOEN-341-PROJECT-GROUP-K/issues
 
-- Nolan created a few tasks on the spot : one for Agnes (front-end, potential back end about product edits)
+- In other words, we are slowly ditching DevOps.
+
+- **Nolan created a few tasks on the spot: **
+
+- One for Agnes (front-end, potential back end, product edits, check #108)
 
