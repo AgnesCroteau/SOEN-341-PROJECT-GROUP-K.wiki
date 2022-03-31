@@ -34,5 +34,7 @@ Scrum part of meeting
 
 - ~~One for front-end, potential back end, product edits, check #108~~ : (**TODO**: Agnes)
 
-- 
+- Oops: Ok, again, a bit of confusion between DevOps and GitHub issues is normal :-)  
+
+- In case of doubt, Nolan is a good reference, but as said previously the bulk of the work should appear on GitHub Issues.
 
