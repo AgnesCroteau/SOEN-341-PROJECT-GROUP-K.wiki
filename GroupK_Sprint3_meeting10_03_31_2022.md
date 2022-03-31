@@ -44,5 +44,7 @@ Scrum part of meeting
 
 - The meeting continues with ongoing discussion & creation of tasks, etc.  
 
+- A review of Sprint 4 has been done.
+
 - TLDR : Check our issues!
 
