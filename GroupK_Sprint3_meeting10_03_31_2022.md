@@ -24,5 +24,5 @@ Scrum part of meeting
 
 - {...}
 
-- As usual, refer to https://dev.azure.com/fcastag/SOEN341-Shopping-Website/_sprints/taskboard/SOEN341-Shopping-Website%20Team/SOEN341-Shopping-Website/Sprint%203 
+- **As usual, refer to the complete board on**: https://dev.azure.com/fcastag/SOEN341-Shopping-Website/_sprints/taskboard/SOEN341-Shopping-Website%20Team/SOEN341-Shopping-Website/Sprint%203 
 
