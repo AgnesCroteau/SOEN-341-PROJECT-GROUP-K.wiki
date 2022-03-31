@@ -42,5 +42,7 @@ Scrum part of meeting
 
 - **Kelly has #110-111**
 
--The meeting continues on discussion & creation of tasks, etc.
+- The meeting continues with ongoing discussion & creation of tasks, etc.  
+
+- TLDR : Check our issues!
 
