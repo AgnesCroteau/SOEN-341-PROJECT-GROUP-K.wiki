@@ -38,3 +38,7 @@ Scrum part of meeting
 
 - In case of doubt, Nolan is a good reference, but as said previously the bulk of the work should appear on GitHub Issues.
 
+- As we are speakin, Jimmy has #107
+
+- Kelly has #110-111
+
