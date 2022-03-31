@@ -8,7 +8,7 @@ Attended by : Nolan, Emilie, Agnes, Francis, Joe, Jimmy, Kelly
 User stories restructuration problem
 ------------------------------------
 
-- Epic, user stories, corresponding tasks : Emilie and Nolan did that for all four features, see picture Emilie sent on Discord (to pin?)
+- Epic, user stories, corresponding tasks : Emilie and Nolan worked on these for all four features, see picture Emilie sent on Discord _(to pin?)..._
 
 - Go to each user story and make sure you have proper story points, description, etc. (**TODO**: Kelly and Nolan)
 
