@@ -7,7 +7,7 @@ Attended by : Nolan, Emilie, Agnes, Francis, Joe, Jimmy, Kelly
 
 - More tasks and epics have been attributed.
 
-- General info and questions about the coding part of the project _as well as_ the presentation part of the project have been addressed.
+- General info and questions about the coding part of the project _as well as_ the presentation part of the project & final report have been addressed.
 
 - An email will be sent to teacher, update to come.
 
