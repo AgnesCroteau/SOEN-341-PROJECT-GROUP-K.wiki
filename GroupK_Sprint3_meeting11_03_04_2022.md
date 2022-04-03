@@ -7,6 +7,14 @@ Attended by : Nolan, Emilie, Agnes, Francis, Joe, Jimmy, Kelly
 
 - More tasks and epics have been attributed.
 
+- General info and questions about the coding part of the project _as well as_ the presentation part of the project have been addressed.
+
+- An email will be sent to teacher, update to come.
+
+- A review of Sprint 4 has been done.
+
 - Please pay attention to the update here: https://github.com/AgnesCroteau/SOEN-341-PROJECT-GROUP-K/issues
 
-- General discussion and questions about the coding part of the project as well as 
+- Please pay attention to the deadlines on Moodle.
+
+- The understanding now is that if you still have questions you can still ask the scrum Master (Nolan) sparingly :-)
