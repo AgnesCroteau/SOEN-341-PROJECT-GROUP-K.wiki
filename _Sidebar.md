@@ -25,4 +25,6 @@
 * [Meeting 11](https://github.com/AgnesCroteau/SOEN-341-PROJECT-GROUP-K/wiki/GroupK_Sprint3_meeting11_03_04_2022)
 * [Acceptance Tests](https://github.com/AgnesCroteau/SOEN-341-PROJECT-GROUP-K/wiki/Acceptance-Tests3)
 
+* [Note on Quality of Code]
+
 
